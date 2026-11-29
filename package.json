@@ -32,7 +32,7 @@
     "tsx": "4.23.15"
   },
   "devDependencies": {
-    "@types/node": "^24.0.0",
+    "@types/node": "^24.19.4",
     "@vitest/coverage-v8": "2.1.9",
     "typescript": "^5.7.0",
     "vitest": "^2.1.9"
